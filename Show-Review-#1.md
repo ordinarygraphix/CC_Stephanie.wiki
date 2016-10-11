@@ -3,3 +3,4 @@ I visited the Cooper Hewitt Design Museum and was fortunate enough to see the Im
 
 
 /Users/steph/Desktop/IMG_4160.JPG
+/Users/steph/Desktop/review 1 .mov
