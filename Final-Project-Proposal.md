@@ -17,6 +17,9 @@ I hope that users will have fun when going through the story.
 Tentative Project Schedule: 
 
 Week 1: Have basic concept and structure of project finished and sketched out. Make a skeleton in chosen platform (processing or p5).
+
 Week 2: Research motion sensor libraries and figure out how to incorporate them into sketch. Make another skeleton.
+
 Week 3: Test to see if sketch runs and detects motion well enough. If not, go back to tweak it.
+
 Week 4: Add aesthetic changes and possibly more choices/story if time allows. 
