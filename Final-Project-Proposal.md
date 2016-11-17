@@ -13,6 +13,8 @@ I know how to use states so that when something is clicked, something else will 
 
 Although the story is not that interesting and is a simple mini story, I just hope that users will enjoy having their choices affect how the movie plays out. I hope that this factor of the project will engage users and let them have fun knowing that they are the ones who are directing and "making" the movie by choosing what happens next. 
 
+*P.S. I am super excited in being able to film again, but I do hope that I am able to execute all of this well enough.* 
+
 Tentative Project Schedule: 
 
 Week 0: Completely plan how the story should go. Have a storyboard of how the story plays out (the choices and endings that can happen). Begin filming the story or have someone draw it out. If filming, make sure all videos are edited if necessary. 
