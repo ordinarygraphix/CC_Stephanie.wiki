@@ -13,7 +13,7 @@ I know how to use states so that when something is clicked, something else will 
 
 Although the story is not that interesting and is a simple mini story, I just hope that users will enjoy having their choices affect how the movie plays out. I hope that this factor of the project will engage users and let them have fun knowing that they are the ones who are directing and "making" the movie by choosing what happens next. 
 
-*P.S. I am super excited in being able to film again, but I do hope that I am able to execute all of this well enough.* 
+*P.S. I may have to add more things since the scope of the project seems too simple, but I am not sure what else to add at the moment, I may make more changes later on. I am also super excited in being able to film again, but I do hope that I am able to execute all of this well enough.* 
 
 Tentative Project Schedule: 
 
