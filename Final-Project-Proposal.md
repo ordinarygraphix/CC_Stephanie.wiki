@@ -24,6 +24,7 @@ Week 1: Finish filming if needed. Begin research on how to incorporate video int
 Week 2: If successful with the skeleton, begin to play around with the states to see if videos will transition depending on the specific area you click on. Use dummy shapes or images. 
 
 Week 3: If successful with the skeleton with states, substitute the dummy videos with actual footage. Make sure this works, check to see if videos may be too large to incorporate. Replace dummy shapes/images with the actual "items". 
-*P.S. I was unable to incorporate footage in processing at one point and wasn't sure if the files were too large, which is why I'm worried about footage being large files* 
+
+*P.S. I was unable to incorporate footage in processing at one point and wasn't sure if the files were too large, which is why I'm worried about footage being large files.* 
 
 Week 4: Do a complete test run to see if the project fully works. Add aesthetic changes if time allows. 
