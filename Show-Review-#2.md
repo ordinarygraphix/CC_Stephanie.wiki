@@ -3,7 +3,7 @@ Over the weekend, I went to see an exhibit called "The Glassroom". Although ther
 One interactive piece at the exhibit is called "The Interfaced Border". This piece allows the user to click on a camera that is surveilling the US/Mexico border. Once you click on a camera, there are instructions/prompts that tell you what you should be looking for. Although this project was discontinued, I found it pretty fascinating since it allowed ordinary citizens to go on this project and look through the surveillance for any suspicious behavior that was being looked for. 
 
 ![](https://github.com/ordinarygraphix/Wiki-Images/blob/master/IMG_4334.JPG)
-The description of the piece, "The Interfaced Border".
+_The description of the piece, "The Interfaced Border"._
 ![](https://github.com/ordinarygraphix/Wiki-Images/blob/master/interacive camera.JPG)
 _The interface of the piece, where you can choose which camera to look through. _
 
