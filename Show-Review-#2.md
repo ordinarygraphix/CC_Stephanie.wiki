@@ -3,8 +3,8 @@ Over the weekend, I went to see an exhibit called "The Glassroom". Although ther
 One interactive piece at the exhibit is called "The Interfaced Border". This piece allows the user to click on a camera that is surveilling the US/Mexico border. Once you click on a camera, there are instructions/prompts that tell you what you should be looking for. Although this project was discontinued, I found it pretty fascinating since it allowed ordinary citizens to go on this project and look through the surveillance for any suspicious behavior that was being looked for. 
 
 ![](https://github.com/ordinarygraphix/Wiki-Images/blob/master/IMG_4334.JPG)
-__The description of the piece, "The Interfaced Border". __
-![](https://github.com/ordinarygraphix/Wiki-Images/blob/master/interactive camera.JPG)
+The description of the piece, "The Interfaced Border".
+![](https://github.com/ordinarygraphix/Wiki-Images/blob/master/interacive camera.JPG)
 _The interface of the piece, where you can choose which camera to look through. _
 
 Another interactive piece that was very interesting is a piece called "Smell Dating". There are ten jars, each with a shirt that was worn for three days. For each jar, you sniff it and rate how attractive the smell is: unattractive, neutral, and attractive. This piece was very interesting and fun to do since I was able to see the results after completely rating each smell. When I got to the results page, I was able to see how my answer compared with other users and a brief description of the person who wore each shirt. 
